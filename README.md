@@ -1,3 +1,9 @@
+# Deprecation notice
+
+I no longer use FreeBSD as a desktop, server, or router. I now daily drive Fedora on my desktop/laptop at the time of writing, and also used macOS on-and-off. My servers now run Rocky Linux and routers are MikroTik.
+
+This repository is long outdated and I can't be bothered to update it, so I won't.
+
 ### About
 
 *linux-browser-installer* is a Bourne shell script to install Linux versions of
